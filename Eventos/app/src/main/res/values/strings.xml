@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Eventos Comunitarios</string>
+
+    <!-- Facebook Configuration (reemplaza con tus valores reales) -->
+    <string name="facebook_app_id">803784808956222</string>
+    <string name="facebook_client_token">e0ff4d64a3f8611d5c47ce3b71d1d69f</string>
+    <string name="fb_login_protocol_scheme">fb803784808956222</string>
+
+    <!-- Auth -->
+    <string name="login">Iniciar Sesión</string>
+    <string name="register">Registrarse</string>
+    <string name="logout">Cerrar Sesión</string>
+    <string name="email">Email</string>
+    <string name="password">Contraseña</string>
+    <string name="display_name">Nombre</string>
+
+    <!-- Events -->
+    <string name="create_event">Crear Evento</string>
+    <string name="event_title">Título</string>
+    <string name="event_description">Descripción</string>
+    <string name="event_date">Fecha</string>
+    <string name="event_time">Hora</string>
+    <string name="event_location">Ubicación</string>
+    <string name="event_category">Categoría</string>
+    <string name="max_attendees">Máximo de asistentes</string>
+</resources>

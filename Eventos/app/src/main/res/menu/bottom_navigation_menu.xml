@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_events"
+        android:icon="@drawable/ic_event"
+        android:title="Eventos"/>
+
+    <item
+        android:id="@+id/navigation_my_events"
+        android:icon="@drawable/ic_my_events"
+        android:title="Mis Eventos"/>
+
+    <item
+        android:id="@+id/navigation_profile"
+        android:icon="@drawable/ic_person"
+        android:title="Perfil"/>
+</menu>

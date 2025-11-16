@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "278659587775",
+    "project_id": "eventos-comunitarios-302cd",
+    "storage_bucket": "eventos-comunitarios-302cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278659587775:android:e3eac0d519a276f38a700a",
+        "android_client_info": {
+          "package_name": "com.example.eventoscomunitarios"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "278659587775-pebnedjop3h7clvt153usj0tarilm82e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCthNuHoLf2Efp3r-pyjlGAD7Zvh01qJv8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "278659587775-pebnedjop3h7clvt153usj0tarilm82e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278659587775:android:9f7f29f1290dbffb8a700a",
+        "android_client_info": {
+          "package_name": "sv.edu.eventoscomunitarios"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "278659587775-pebnedjop3h7clvt153usj0tarilm82e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCthNuHoLf2Efp3r-pyjlGAD7Zvh01qJv8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "278659587775-pebnedjop3h7clvt153usj0tarilm82e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
